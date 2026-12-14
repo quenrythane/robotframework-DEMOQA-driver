@@ -1,4 +1,3 @@
-robotframework
+robotframework>=7.0
 robotframework-seleniumlibrary
-chromedriver_autoinstaller
-lxml
+robotframework-browser
